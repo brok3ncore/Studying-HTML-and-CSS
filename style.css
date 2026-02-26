@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#ffffff;
+  color:#1f2a3a;
+}
+
+.wrap{
+  padding:28px;
+  display:flex;
+  justify-content:center;
+}
+
+.pricing{
+  width: 980px;
+  border:1px solid #d7d7d7;
+  border-radius:6px;
+  overflow:hidden;
+  display:flex;
+  background:#fff;
+}
+
+.col{
+  flex:1;
+  border-left:1px solid #dcdcdc;
+}
+.col:first-child{ border-left:none; }
+.col-left{ flex:1.25; }
+
+.head{
+  height:120px;
+  padding:16px 14px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+}
+
+.left-head{
+  background:#8090b0;
+  align-items:flex-start;
+  padding-left:22px;
+}
+.choose{
+  font-size:20px;
+  font-weight:700;
+}
+
+.tier .tier-name{
+  text-transform: lowercase;
+  font-size:18px;
+  font-weight:700;
+  opacity:.95;
+  margin-bottom:6px;
+}

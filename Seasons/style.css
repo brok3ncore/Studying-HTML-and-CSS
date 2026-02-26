@@ -1,0 +1,91 @@
+* { box-sizing: border-box; }
+
+body{
+  margin:0;
+  padding:40px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#ffffff;
+  color:#222;
+}
+
+.card{
+  width: 320px;
+  margin: 0 auto;
+  background:#f2f2f2;
+  padding: 14px 16px;
+}
+
+.title{
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.tree details{
+  margin: 6px 0;
+}
+
+.tree summary{
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color:#333;
+  list-style: none; /* убираем стандартный маркер */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Своя "стрелочка" как в примере */
+.tree summary::before{
+  content: "›";
+  display: inline-block;
+  width: 14px;
+  font-weight: 700;
+  color:#555;
+  transform: rotate(0deg);
+  transition: transform .12s ease;
+}
+
+.tree details[open] > summary::before{
+  transform: rotate(90deg);
+}
+
+.tree ul{
+  margin: 6px 0 0 26px;  /* отступ как на примере */
+  padding: 0;
+  list-style: none;
+}
+
+.tree li{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 13px;
+  color:#222;
+}
+
+/* Иконки (подставь свои картинки из pdf в папку /icons) */
+.icon{
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+/* Замени пути/названия под свои файлы */
+.icon-winter{ background-image: url("icons/winter.png"); }
+.icon-spring{ background-image: url("icons/spring.png"); }
+.icon-summer{ background-image: url("icons/summer.png"); }
+.icon-autumn{ background-image: url("icons/autumn.png"); }
+
+/* Если иконок пока нет — временно можно так (раскомментируй)
+.icon-winter::after{ content:"❄️"; }
+.icon-spring::after{ content:"🌷"; }
+.icon-summer::after{ content:"🍉"; }
+.icon-autumn::after{ content:"🍁"; }
+.icon{ background-image:none; }
+*/

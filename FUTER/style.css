@@ -1,0 +1,120 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.footer {
+  width: 760px;
+  margin: 70px auto;
+  padding: 26px 28px 18px;
+
+  background: linear-gradient(#355a73, #2a4c64);
+  color: #d7e2ea;
+}
+
+.footer__inner {
+  position: relative;
+  min-height: 110px;
+}
+
+.footer__cols {
+  float: left;
+  width: 70%;
+}
+
+.footer__menu {
+  float: left;
+  width: 50%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__menu li {
+  margin: 2px 0;
+}
+
+.footer__menu a {
+  color: #d7e2ea;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.footer__menu a:hover {
+  text-decoration: underline;
+}
+
+.footer__social {
+  float: right;
+  width: 30%;
+  text-align: right;
+  padding-top: 6px;
+}
+
+.social {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  margin-left: 10px;
+
+  border-radius: 4px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px;
+
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.social--fb {
+  background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>\
+<path fill='%23dcdcdc' d='M14 8.5V7c0-.8.2-1 1-1h2V3h-3c-2.5 0-4 1.6-4 4v1.5H8V12h2v9h4v-9h2.8l.7-3.5H14z'/>\
+</svg>");
+}
+
+.social--ig {
+  background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>\
+<path fill='%23dcdcdc' d='M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z'/>\
+<path fill='%23dcdcdc' d='M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'/>\
+<circle cx='17.5' cy='6.5' r='1.2' fill='%23dcdcdc'/>\
+</svg>");
+}
+
+.social--yt {
+  background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>\
+<path fill='%23dcdcdc' d='M21.6 7.2s-.2-1.5-.9-2.1c-.8-.9-1.8-.9-2.2-1C15.6 3.8 12 3.8 12 3.8h0s-3.6 0-6.5.3c-.4.1-1.4.1-2.2 1C2.6 5.7 2.4 7.2 2.4 7.2S2.1 9 2.1 10.8v1.7c0 1.8.3 3.6.3 3.6s.2 1.5.9 2.1c.8.9 1.9.9 2.4 1 1.8.2 6.3.3 6.3.3s3.6 0 6.5-.3c.4-.1 1.4-.1 2.2-1 .7-.6.9-2.1.9-2.1s.3-1.8.3-3.6v-1.7c0-1.8-.3-3.6-.3-3.6z'/>\
+<path fill='%232a4c64' d='M10 9.2v5.6l5-2.8-5-2.8z'/>\
+</svg>");
+}
+
+/* --------- SVG (цветные) при наведении --------- */
+.social--fb:hover {
+  background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>\
+<path fill='%231877F2' d='M14 8.5V7c0-.8.2-1 1-1h2V3h-3c-2.5 0-4 1.6-4 4v1.5H8V12h2v9h4v-9h2.8l.7-3.5H14z'/>\
+</svg>");
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.social--ig:hover {
+  background-image: url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'>\
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>\
+<stop offset='0' stop-color='%23f58529'/>\
+<stop offset='0.5' stop-color='%23dd2a7b'/>\
+<stop offset='1' stop-color='%23515bd4'/>\
+</linearGradient></defs>\
+<path fill='url(%23g)' d='M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z'/>\
+<path fill='url(%23g)' d

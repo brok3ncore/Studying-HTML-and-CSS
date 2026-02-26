@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+.container {
+  width: 420px;
+  margin: 40px auto;
+}
+
+h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* Общие отступы списков */
+ol {
+  margin-left: 22px;
+  padding-left: 0;
+}
+
+/* Римские цифры */
+.roman {
+  list-style-type: upper-roman;
+}
+
+.roman > li::marker {
+  font-weight: bold;
+  color: #000;
+}
+
+/* Обычные цифры */
+.decimal {
+  list-style-type: decimal;
+}
+
+.decimal > li::marker {
+  color: #000;
+}
+
+/* Буквы */
+.alpha {
+  list-style-type: lower-alpha;
+}
+
+.alpha > li::marker {
+  color: #5a63d8;
+}
+
+/* Текст пунктов */
+.text {
+  color: #5a63d8;
+  font-weight: normal;
+}
